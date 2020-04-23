@@ -1,1 +1,2 @@
 # **Manifesto**
+My map is Temple Invasion.  My goal is to create a map that feels like you are invading a temple like structure that has some puzzles and enemies guarding its secrets.  The lava is meant to invoke a hellish temple.  I wanted the level to be dangerous but not just from actual enemies but the environment as well.  
