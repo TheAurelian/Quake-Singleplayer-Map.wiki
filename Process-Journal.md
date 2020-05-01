@@ -6,6 +6,7 @@ I really liked the idea of making a map based around a temple and lava.  Origina
 [![](https://raw.githubusercontent.com/TheAurelian/Quake-Singleplayer-Map/master/SingleMap.jpg)](https://github.com/TheAurelian/Quake-Singleplayer-Map/wiki/2D-Top-Down-Map)
 
 # **April 28th, 2020 - Greybox**
+![](https://github.com/TheAurelian/Quake-Singleplayer-Map/blob/master/Entrance.jpg?raw=true)
 
 # **April 30th, 2020 - Walkthrough**
 Here is a link to a short video walkthrough of my level's greybox and the ideas behind my design of the level.  https://www.youtube.com/watch?v=tr180pkUYHo&feature=youtu.be
