@@ -14,7 +14,7 @@ I like the idea of adding secrets to get better items much like they did in the 
 ![](https://github.com/TheAurelian/Quake-Singleplayer-Map/blob/master/Ambush.jpg?raw=true)
 One of the claustrophobic sections of the map intended to literally give you no room to dodge.  It feels even more enclosed after coming from such an open area.
 ![](https://github.com/TheAurelian/Quake-Singleplayer-Map/blob/master/LavaHall.jpg?raw=true)
-And of course after just a narrow area you come out to a grand hall which makes it feel even larger.  I really like the idea of making the environment dangerous but at the same time this isn't meant to be a platformer so I tried to make the jump easy despite being on somewhat narrow platforms.  
+And of course after just a narrow area you come out to a grand hall which makes it feel even larger.  I really like the idea of making the environment dangerous but at the same time this isn't meant to be a platformer so I tried to make the jump easy despite being on somewhat narrow platforms.  I think this was the biggest challenge for me; to create a sort of jump platform puzzle without being too difficult yet still interesting.  I've always really enjoyed jump puzzles in various game but as such I also tend to be pretty good at them so something that is easy for me isn't probably easy for most players.
 ![](https://github.com/TheAurelian/Quake-Singleplayer-Map/blob/master/Boss.jpg?raw=true)
 Of course no temple would be complete without some kind of grand alter room which is also the perfect place for a boss.
 
