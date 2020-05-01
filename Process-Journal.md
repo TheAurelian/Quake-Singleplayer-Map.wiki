@@ -6,11 +6,17 @@ I really liked the idea of making a map based around a temple and lava.  Origina
 [![](https://raw.githubusercontent.com/TheAurelian/Quake-Singleplayer-Map/master/SingleMap.jpg)](https://github.com/TheAurelian/Quake-Singleplayer-Map/wiki/2D-Top-Down-Map)
 
 # **April 28th, 2020 - Greybox**
+The idea behind my map is essentially that of a temple which means I wanted it to feel at times very large and grand while at other times very claustrophobic.  I wanted to make the map play pretty straight forward; no guessing about where you needed to go but enough choices and options that it gives the player some freedom in how they approach it.  
 ![](https://github.com/TheAurelian/Quake-Singleplayer-Map/blob/master/Entrance.jpg?raw=true)
+The entrance area to the temple is supposed to be essentially situated in the side of a mountain with a bit of a lava moat and walls for defense. 
 ![](https://github.com/TheAurelian/Quake-Singleplayer-Map/blob/master/LavaItem.jpg?raw=true)
+I like the idea of adding secrets to get better items much like they did in the original quake but I also didn't want to make those secrets too difficult.  Adding an open secret with a bit of a jump platformer was a way of saying this is over here and you can get it but it might hurt you in doing so.  The idea of high risk, high reward. 
 ![](https://github.com/TheAurelian/Quake-Singleplayer-Map/blob/master/Ambush.jpg?raw=true)
+One of the claustrophobic sections of the map intended to literally give you no room to dodge.  It feels even more enclosed after coming from such an open area.
 ![](https://github.com/TheAurelian/Quake-Singleplayer-Map/blob/master/LavaHall.jpg?raw=true)
+And of course after just a narrow area you come out to a grand hall which makes it feel even larger.  I really like the idea of making the environment dangerous but at the same time this isn't meant to be a platformer so I tried to make the jump easy despite being on somewhat narrow platforms.  
 ![](https://github.com/TheAurelian/Quake-Singleplayer-Map/blob/master/Boss.jpg?raw=true)
+Of course no temple would be complete without some kind of grand alter room which is also the perfect place for a boss.
 
 # **April 30th, 2020 - Walkthrough**
 Here is a link to a short video walkthrough of my level's greybox and the ideas behind my design of the level.  https://www.youtube.com/watch?v=tr180pkUYHo&feature=youtu.be
