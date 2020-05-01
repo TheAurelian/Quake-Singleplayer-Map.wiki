@@ -8,5 +8,6 @@ I really liked the idea of making a map based around a temple and lava.  Origina
 # **April 28th, 2020 - Greybox**
 
 # **April 30th, 2020 - Walkthrough**
+Here is a link to a short video walkthrough of my level's greybox and the ideas behind my design of the level.  https://www.youtube.com/watch?v=tr180pkUYHo&feature=youtu.be
 
 # **May 1st, 2020 - Player Feedback**
