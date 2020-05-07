@@ -23,6 +23,6 @@ Here is a link to a short video walkthrough of my level's greybox and the ideas 
 
 # **April 30th, 2020 - Player Feedback**
 
-# **May 5th, 2020 - Enemies**
+# **May 5th, 2020 - Enemies & Map Tweaks**
 
 # **May 7th, 2020 - Walkthrough**
