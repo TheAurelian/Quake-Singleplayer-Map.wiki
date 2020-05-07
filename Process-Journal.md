@@ -22,3 +22,7 @@ Of course no temple would be complete without some kind of grand alter room whic
 Here is a link to a short video walkthrough of my level's greybox and the ideas behind my design of the level.  https://www.youtube.com/watch?v=tr180pkUYHo&feature=youtu.be
 
 # **April 30th, 2020 - Player Feedback**
+
+# **May 5th, 2020 - Enemies**
+
+# **May 7th, 2020 - Walkthrough**
