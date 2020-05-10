@@ -22,6 +22,7 @@ Of course no temple would be complete without some kind of grand alter room whic
 Here is a link to a short video walkthrough of my level's greybox and the ideas behind my design of the level.  https://www.youtube.com/watch?v=tr180pkUYHo&feature=youtu.be
 
 # **April 30th, 2020 - Player Feedback**
+I had several people play test from both the game design department and from outside of it.  Overall they liked the concept for a first pass but my most common complaint was that the outside area felt too flat.  It didn't feel like a natural environment with a temple entrance sticking out of it.  I'll be addressing this issue later on by using the vertex tool to make the outside environment more natural looking instead of just being flat.
 
 # **May 5th, 2020 - Enemies & Map Tweaks**
 I wanted to add some more secret areas to the map without overdoing it so finding the right balance was a bit tricky.  There needed to be enough that for everything I wanted but not too much that it felt like half of the level was a secret.  I addressed this by leaving in and counting the two open secrets that are a bit of a jump platformer for some of the items.  This made them feel sort of like a bonus without being too much of a secret either.  
