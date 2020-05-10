@@ -24,5 +24,9 @@ Here is a link to a short video walkthrough of my level's greybox and the ideas 
 # **April 30th, 2020 - Player Feedback**
 
 # **May 5th, 2020 - Enemies & Map Tweaks**
+I wanted to add some more secret areas to the map without overdoing it so finding the right balance was a bit tricky.  There needed to be enough that for everything I wanted but not too much that it felt like half of the level was a secret.  I addressed this by leaving in and counting the two open secrets that are a bit of a jump platformer for some of the items.  This made them feel sort of like a bonus without being too much of a secret either.  
+
+Another issue I had right out of the gate is the when some mobs got triggered they would trigger other mobs.  I still had a couple of cases where that happened but I managed to narrow it down by clustering enemies in groups rather than staggering them around everywhere.  This impacted the feel a bit and required me to make a few adjustments later in the level such as the addition of side walls at the pillars as show in the picture below.  
+![](https://github.com/TheAurelian/Quake-Singleplayer-Map/blob/master/Triggers2.jpg?raw=true)
 
 # **May 7th, 2020 - Walkthrough**
