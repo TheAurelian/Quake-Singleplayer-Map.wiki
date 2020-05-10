@@ -29,4 +29,9 @@ I wanted to add some more secret areas to the map without overdoing it so findin
 Another issue I had right out of the gate is the when some mobs got triggered they would trigger other mobs.  I still had a couple of cases where that happened but I managed to narrow it down by clustering enemies in groups rather than staggering them around everywhere.  This impacted the feel a bit and required me to make a few adjustments later in the level such as the addition of side walls at the pillars as show in the picture below.  
 ![](https://github.com/TheAurelian/Quake-Singleplayer-Map/blob/master/Triggers2.jpg?raw=true)
 
-# **May 7th, 2020 - Walkthrough**
+# **May 9th, 2020 - Framing**
+A big part of my map design was framing the areas and openings for the most visually compelling narrative.  I really love the idea of coming out of a narrow passage and seeing this nice giant hallway you need to transverse and giving you a feel for how big this place could be.  Based on some of my player feedback I seem to be doing a pretty good job at it but they did say since I make almost everything framing that it might start to lose it's effect in a longer game as they would come to expect it.
+![](https://github.com/TheAurelian/Quake-Singleplayer-Map/blob/master/Triggers1.jpg?raw=true)
+
+# **May 10th, 2020 - Walkthrough**
+Here is a link to a short video walkthrough of my level's triggers and the ideas behind my design of the triggers and enemies.  https://www.youtube.com/watch?v=IwjgIetzncA
