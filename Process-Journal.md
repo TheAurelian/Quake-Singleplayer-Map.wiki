@@ -36,3 +36,7 @@ A big part of my map design was framing the areas and openings for the most visu
 
 # **May 10th, 2020 - Walkthrough**
 Here is a link to a short video walkthrough of my level's triggers and the ideas behind my design of the triggers and enemies.  https://www.youtube.com/watch?v=IwjgIetzncA
+
+# **May 12th, 2020 - Finalizing**
+
+# **May 14th, 2020 - Final Walkthrough**
