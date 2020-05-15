@@ -42,3 +42,4 @@ Finalizing the map design and layout.  I  wanted to make the level essentially f
 ![](https://github.com/TheAurelian/Quake-Singleplayer-Map/blob/master/Lava.jpg?raw=true)
 
 # **May 14th, 2020 - Final Walkthrough**
+Here is a link to a short video walkthrough of my level design.  https://youtu.be/DR3QcfRK6eE
