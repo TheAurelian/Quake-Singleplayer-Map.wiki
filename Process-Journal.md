@@ -41,5 +41,5 @@ Here is a link to a short video walkthrough of my level's triggers and the ideas
 Finalizing the map design and layout.  I  wanted to make the level essentially feel like a temple with old columns that aren't quite stable or smooth, perhaps even falling down.  Of course lava is a must for any temple.  A temple is a nice mix of grand areas and very narrow and tight places so I did my best to use those  narrow corridors to lead out to the grand places and frame the rooms.
 ![](https://github.com/TheAurelian/Quake-Singleplayer-Map/blob/master/Lava.jpg?raw=true)
 
-# **April 16th, 2020 - Final Walkthrough**
-Here is a link to a short video walkthrough of my level design.  https://youtu.be/xVCtCzEhMq4
+# **May 14th, 2020 - Final Walkthrough**
+Here is a link to a short video walkthrough of my level design.  https://youtu.be/DR3QcfRK6eE
